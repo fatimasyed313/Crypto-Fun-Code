@@ -1,0 +1,36 @@
+
+# Crypto Trading Signal App
+
+print("==============================")
+print("   AI CRYPTO SIGNAL APP")
+print("==============================")
+
+# Select cryptocurrency
+coin = input("Enter coin name (BTC, ETH, SOL): ")
+
+# Enter current and previous prices
+previous_price = float(input("Enter previous price: "))
+current_price = float(input("Enter current price: "))
+
+print("\nAnalyzing Crypto Market...")
+
+# Check price movement
+if current_price > previous_price:
+
+    print("\nCoin:", coin)
+    print("Signal: LONG 🟢")
+    print("Price is going UP!")
+
+elif current_price < previous_price:
+
+    print("\nCoin:", coin)
+    print("Signal: SHORT 🔴")
+    print("Price is going DOWN!")
+
+else:
+
+    print("\nCoin:", coin)
+    print("Signal: HOLD 🟡")
+    print("Price is unchanged!")
+
+print("\nThank you for using Crypto Signal App!")
